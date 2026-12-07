@@ -1,0 +1,11 @@
+{
+  "name": "TutorConnect SA",
+  "description": "South Africa's premier online platform connecting qualified teachers with students for extra lessons, featuring live video classrooms and AI-powered study assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
